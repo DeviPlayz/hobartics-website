@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FTC DriveCoach · Practice video analysis by Hobartics 37028</title>
+  <meta name="description" content="FTC DriveCoach is a free, local-first desktop app from FTC Team 37028 Hobartics. It tracks your robot from overhead practice video and measures driving, practice drills and strategic route choices." />
+  <meta name="theme-color" content="#f8f1e4" />
+  <link rel="canonical" href="https://hobarticsftc.netlify.app/drivecoach" />
+
+  <!-- Share preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Hobartics 37028" />
+  <meta property="og:title" content="FTC DriveCoach · Practice video analysis by Hobartics 37028" />
+  <meta property="og:description" content="A free, local-first desktop app that analyzes overhead practice video of an FTC robot: driving metrics, drills and strategic route comparisons. Not public yet: ask us for the preview." />
+  <meta property="og:url" content="https://hobarticsftc.netlify.app/drivecoach" />
+  <meta property="og:image" content="https://hobarticsftc.netlify.app/assets/og-share-drivecoach.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="FTC DriveCoach share card: Measure the drive. Coach the driver. next to a DriveCoach report screenshot." />
+  <meta property="og:locale" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="FTC DriveCoach · Practice video analysis by Hobartics 37028" />
+  <meta name="twitter:description" content="A free, local-first desktop app that analyzes overhead practice video of an FTC robot: driving metrics, drills and strategic route comparisons. Not public yet: ask us for the preview." />
+  <meta name="twitter:image" content="https://hobarticsftc.netlify.app/assets/og-share-drivecoach.png" />
+  <meta name="twitter:image:alt" content="FTC DriveCoach share card: Measure the drive. Coach the driver. next to a DriveCoach report screenshot." />
+
+  <!-- Icons -->
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+
+  <!-- Fonts are served from this site (assets/fonts/fonts.css) so they load offline and fast. -->
+
+  <script>
+    (function () {
+      try {
+        window.__hbStart = Date.now();
+        document.documentElement.classList.add('is-loading');
+        var t = localStorage.getItem('hobartics-theme');
+        if (t === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+        if (localStorage.getItem('hobartics-motion') === 'off') document.documentElement.classList.add('no-motion');
+        if (localStorage.getItem('hobartics-lang') === 'es') document.documentElement.setAttribute('lang', 'es');
+        window.setTimeout(function () { var l = document.getElementById('site-loader'); if (l) { l.classList.add('done'); document.documentElement.classList.remove('is-loading'); } }, 5000);
+      } catch (e) {}
+    })();
+  </script>
+  <meta name="color-scheme" content="dark light" />
+  <link rel="preload" href="assets/fonts/ca0ae6-qkB9XvYC6trAT55ZBi1ueQVIjQTD-JrIH2G7nytkHRyQ8p4wUje6bg.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/is-jizBRFtNs2ka5fXjeivQ4LroWlx-6zUTjg.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="assets/fonts/fonts.css" />
+  <link rel="stylesheet" href="assets/fonts/instrument-serif.css" />
+  <style>
+    html.is-loading { overflow: hidden; }
+    #site-loader { position: fixed; inset: 0; z-index: 300; background: #f8f1e4; }
+    html[data-theme="dark"] #site-loader { background: #17140f; }
+  </style>
+  <link rel="stylesheet" href="styles.css?v=11" />
+  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "FTC DriveCoach",
+    "softwareVersion": "0.3.7",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "Windows",
+    "url": "https://hobarticsftc.netlify.app/drivecoach",
+    "image": "https://hobarticsftc.netlify.app/assets/og-share-drivecoach.png",
+    "description": "A free, offline desktop app that analyzes overhead practice video of an FTC robot and reports driving measurements, drill results and route comparisons.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "creator": {
+      "@type": "Organization",
+      "name": "Hobartics",
+      "alternateName": "FTC Team 37028",
+      "url": "https://hobarticsftc.netlify.app/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div class="site-loader" id="site-loader" role="status" aria-label="Loading">
+    <img src="assets/hobartics-logo.webp" alt="" />
+    <p class="sl-name">Hobartics</p>
+    <p class="sl-sub">FTC Team 37028</p>
+    <span class="sl-bar" aria-hidden="true"></span>
+  </div>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <span class="scroll-progress" aria-hidden="true"></span>
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <img src="assets/hobartics-logo.webp" alt="" />
+        <span class="brand-text">
+          <span class="brand-name">Hobartics</span>
+          <span class="brand-sub">FTC Team 37028</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="#features">Features</a>
+        <a href="#gallery">Screenshots</a>
+        <a href="#faq">FAQ</a>
+        <a href="drivecoach.html" class="nav-cta active" aria-current="page">DriveCoach</a>
+        <a href="practicedeck.html" class="nav-cta">Practice Deck</a>
+        <button class="gear" type="button" aria-label="Settings" aria-expanded="false" aria-controls="settings-panel" title="Settings">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+        </button>
+      </nav>
+    </div>
+
+    <div class="settings-panel" id="settings-panel" hidden>
+      <p class="settings-title">Settings</p>
+      <label class="setting">
+        <span><strong>Dark mode</strong><em>Use a dark paper and ink look.</em></span>
+        <input type="checkbox" class="switch" id="set-dark" role="switch" />
+      </label>
+      <label class="setting">
+        <span><strong>Moving parts</strong><em>Gentle motion on the logo, glow and cards.</em></span>
+        <input type="checkbox" class="switch" id="set-motion" role="switch" checked />
+      </label>
+      <label class="setting">
+        <span><strong>Language</strong><em>Use the site in English or Spanish.</em></span>
+        <select class="lang-select" id="set-lang" aria-label="Language">
+          <option value="en" translate="no">English</option>
+          <option value="es" translate="no">Español</option>
+        </select>
+      </label>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero dc-hero">
+      <div class="wrap dc-hero-grid">
+        <div class="rise">
+          <p class="dc-meta">FTC DriveCoach <span class="dot" aria-hidden="true"></span> Desktop app <span class="muted">Preview v0.3.7</span></p>
+          <h1>Measure the drive. <em>Coach</em> the driver.</h1>
+          <p class="lede">
+            FTC DriveCoach is a free desktop app that analyzes overhead video of a robot practicing
+            on an FTC field. It tracks the robot, measures how the driver moves, and shows where a
+            better route or a calmer approach was possible.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#features">See what it does</a>
+            <a class="btn btn-ghost" href="#how">How it works <span class="arrow">→</span></a>
+          </div>
+        </div>
+        <figure class="hero-shot rise" style="--d:.08s;margin:0">
+          <div class="window">
+            <div class="window-bar" aria-hidden="true">
+              <div class="dots"><span></span><span></span><span></span></div>
+              <span class="window-title">FTC DriveCoach — Video Analysis report</span>
+            </div>
+            <img src="assets/drivecoach-review.webp" alt="DriveCoach video analysis report: run summary with measured coverage, distance, average speed and heading, above the recording and field trajectory panels" />
+          </div>
+          <figcaption class="hand">The run summary, from our test data</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="facts" aria-label="DriveCoach facts">
+      <div class="wrap">
+        <div class="fact reveal"><strong>Free</strong><span>No account, no subscription</span></div>
+        <div class="fact reveal" style="--d:.06s"><strong>Offline</strong><span>Runs on your own computer</span></div>
+        <div class="fact reveal" style="--d:.12s"><strong>Private</strong><span>Video stays on your machine</span></div>
+        <div class="fact reveal" style="--d:.18s"><strong>Windows</strong><span>Desktop app (Tauri)</span></div>
+      </div>
+    </section>
+
+    <!-- 01 Features -->
+    <section class="block" id="features">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="kicker"><span class="n">01</span> What it does</p>
+          <h2>More than a stopwatch</h2>
+          <p>
+            DriveCoach asks three questions about every practice run: how well did the driver control
+            the robot, how well did they run the mechanisms, and did they make good strategic choices?
+          </p>
+        </div>
+        <div class="feature-list">
+          <div class="feature reveal">
+            <span class="feature-num">01</span>
+            <h3>Robot tracking</h3>
+            <p>Calibrate the field from four corners, then track the robot with AprilTag markers, OpenCV color and shape detection, or the optional markerless EdgeTAM tracker.</p>
+          </div>
+          <div class="feature reveal" style="--d:.06s">
+            <span class="feature-num">02</span>
+            <h3>Driving analytics</h3>
+            <p>Speed, acceleration, distance, turns, stationary periods, overshoot and alignment error. Five drill templates with targets and reference routes show how close the driver got.</p>
+          </div>
+          <div class="feature reveal">
+            <span class="feature-num">03</span>
+            <h3>Strategic analysis</h3>
+            <p>Mark obstacles, scoring zones and game elements. DriveCoach reconstructs the field, plans footprint-aware routes and compares the driver's choice with plausible alternatives.</p>
+          </div>
+          <div class="feature reveal" style="--d:.06s">
+            <span class="feature-num">04</span>
+            <h3>Review in sync</h3>
+            <p>Scrub the video, overlay the tag and trajectory, jump to events and see the heatmap. Every observation is timestamped and linked back to evidence.</p>
+          </div>
+          <div class="feature reveal">
+            <span class="feature-num">05</span>
+            <h3>Track progress</h3>
+            <p>Compare sessions over time and export a JSON report with measurements, samples, calibration and robot profile snapshots.</p>
+          </div>
+          <div class="feature reveal" style="--d:.06s">
+            <span class="feature-num">06</span>
+            <h3>Local by design</h3>
+            <p>No cloud, no accounts, no paid AI. The engine runs on 127.0.0.1 and your recordings stay in a local data folder on your PC.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 Gallery -->
+    <section class="block alt" id="gallery">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="kicker"><span class="n">02</span> Inside the app</p>
+          <h2>From recording to report</h2>
+          <p>Screenshots of the current preview build, using the team's synthetic test footage.</p>
+        </div>
+        <div class="gallery">
+          <figure class="window reveal" style="margin:0">
+            <div class="window-bar" aria-hidden="true">
+              <div class="dots"><span></span><span></span><span></span></div>
+              <span class="window-title">DriveCoach — Video Analysis</span>
+            </div>
+            <img src="assets/drivecoach-tracking.webp" alt="DriveCoach Video Analysis screen with tracking mode, robot profile and field configuration" loading="lazy" />
+            <figcaption>Video Analysis: import a recording, pick a robot profile and field, and choose a tracker.</figcaption>
+          </figure>
+          <figure class="window reveal" style="--d:.06s;margin:0">
+            <div class="window-bar" aria-hidden="true">
+              <div class="dots"><span></span><span></span><span></span></div>
+              <span class="window-title">DriveCoach — Practice Drills</span>
+            </div>
+            <img src="assets/drivecoach-drills.webp" alt="DriveCoach Practice Drills screen for placing targets and a reference route on the field" loading="lazy" />
+            <figcaption>Practice Drills: define a target, a route and the criteria for a good run.</figcaption>
+          </figure>
+          <figure class="window reveal" style="margin:0">
+            <div class="window-bar" aria-hidden="true">
+              <div class="dots"><span></span><span></span><span></span></div>
+              <span class="window-title">DriveCoach — Strategic Analysis</span>
+            </div>
+            <img src="assets/drivecoach-strategy.webp" alt="DriveCoach Strategic Analysis screen with a reconstructed field showing actual, recommended and alternative routes" loading="lazy" />
+            <figcaption>Strategic Analysis: compare the actual route (blue) with a recommended route (green) and an alternative (purple).</figcaption>
+          </figure>
+          <figure class="window reveal" style="--d:.06s;margin:0">
+            <div class="window-bar" aria-hidden="true">
+              <div class="dots"><span></span><span></span><span></span></div>
+              <span class="window-title">DriveCoach — Analysis report</span>
+            </div>
+            <img src="assets/drivecoach-review.webp" alt="DriveCoach analysis report with robot trajectory, heatmap, speed chart and target approach table" loading="lazy" />
+            <figcaption>Run summary: how much of the run was measured, plus distance, average speed and heading coverage.</figcaption>
+          </figure>
+        </div>
+        <div class="whats-new reveal">
+          <div>
+            <p class="kicker"><span class="n">v0.3.7</span> What's new</p>
+            <h3>Added in the latest preview</h3>
+          </div>
+          <ul>
+            <li><strong>Markerless tracking.</strong> An optional EdgeTAM tracker can follow the robot without AprilTag markers.</li>
+            <li><strong>Route comparisons.</strong> Footprint-aware route planning shows the driver's route next to plausible alternatives.</li>
+            <li><strong>Practice drills.</strong> Five drill templates with targets and reference routes, including overshoot and alignment.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 How it works -->
+    <section class="block" id="how">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="kicker"><span class="n">03</span> How it works</p>
+          <h2>Set up once. Review every run.</h2>
+        </div>
+        <div class="steps">
+          <div class="step reveal">
+            <span class="step-num">01</span>
+            <h3>Create a robot and field</h3>
+            <p>Enter the robot size, tag ID and marker position. Enter the field size in meters.</p>
+          </div>
+          <div class="step reveal" style="--d:.06s">
+            <span class="step-num">02</span>
+            <h3>Import a video</h3>
+            <p>Use an overhead clip of practice: MP4, MOV, AVI or MKV up to 4K. Keep the camera fixed.</p>
+          </div>
+          <div class="step reveal" style="--d:.12s">
+            <span class="step-num">03</span>
+            <h3>Click the four corners</h3>
+            <p>Mark the field corners so DriveCoach can correct the camera angle. Preview the result.</p>
+          </div>
+          <div class="step reveal" style="--d:.18s">
+            <span class="step-num">04</span>
+            <h3>Run and review</h3>
+            <p>DriveCoach tracks the robot, builds the report and compares your run with the reference.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 Honest preview -->
+    <section class="block tight" id="honest" style="padding-top:0">
+      <div class="wrap">
+        <div class="honest reveal">
+          <p class="kicker"><span class="n">04</span> An honest preview</p>
+          <h2>Know what the numbers mean</h2>
+          <p>
+            FTC DriveCoach is an engineering preview. It is built with care, and it is not a validated
+            competition measurement instrument yet.
+          </p>
+          <ul>
+            <li>Calculations are deterministic: positions, distances, speeds and route scores come from computer vision and maths, not from AI.</li>
+            <li>Real-camera accuracy is not measured yet. The team must annotate real practice footage first.</li>
+            <li>Mechanism analysis and AI coaching are planned for later milestones. The core app works fully without them and without Ollama.</li>
+            <li>Windows installers are unsigned previews. Public release needs signing and more validation.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 Who it's for -->
+    <section class="block" id="stack" style="padding-top:56px">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="kicker"><span class="n">05</span> Under the hood</p>
+          <h2>Made with open tools</h2>
+          <p>
+            A Tauri 2 desktop shell with a React and TypeScript interface. The analysis engine is Python
+            with OpenCV, NumPy, SQLite, AprilTag 3 and FFmpeg. Optional local AI uses Ollama and is never
+            required.
+          </p>
+        </div>
+        <div class="plain-cards">
+          <article class="plain-card reveal">
+            <h3>FTC teams</h3>
+            <p>Record a practice run from above, upload it, and get clear feedback within minutes. No special camera or markers are required if you use the experimental markerless tracker.</p>
+          </article>
+          <article class="plain-card reveal" style="--d:.06s">
+            <h3>Coaches</h3>
+            <p>Use drill results and route comparisons in practice. See where a driver is losing time and what to train next, with evidence from the video.</p>
+          </article>
+          <article class="plain-card reveal" style="--d:.12s">
+            <h3>Builders</h3>
+            <p>The engine, frontend and docs live in one project. Architecture notes, validation records and a product specification explain how it is built and tested.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 FAQ -->
+    <section class="block alt" id="faq">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="kicker"><span class="n">06</span> Questions</p>
+          <h2>Frequently asked questions</h2>
+          <p>Short answers about how DriveCoach works and what it needs.</p>
+        </div>
+        <div class="faq">
+          <details class="faq-item reveal" open>
+            <summary>Does DriveCoach need an internet connection?</summary>
+            <div class="faq-body"><p>No. The analysis runs offline on your own computer. The only network service is a local engine on 127.0.0.1 that the desktop app talks to. Optional extras, such as the markerless EdgeTAM tracker and local Ollama coaching, also run on your machine.</p></div>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Do I need AprilTag markers on my robot?</summary>
+            <div class="faq-body"><p>No, but they help. DriveCoach can track the robot with AprilTag markers, with color and shape detection, or with the experimental markerless EdgeTAM tracker. With markerless tracking, heading is only available on annotated frames.</p></div>
+          </details>
+          <details class="faq-item reveal">
+            <summary>What kind of video can I import?</summary>
+            <div class="faq-body"><p>MP4, MOV, AVI or MKV files up to 4K, four hours and 8 GB. H.264 MP4 plays most reliably in the app. Keep the camera fixed and overhead, and mark the four field corners so DriveCoach can correct the camera angle.</p></div>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Does AI score my driver?</summary>
+            <div class="faq-body"><p>No. Positions, distances, speeds, drill results and route comparisons are calculated with computer vision and maths, not AI. DriveCoach does not give a single composite score. AI coaching with local Ollama is planned for a later milestone and will always be optional.</p></div>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Is it free? Do I need an account?</summary>
+            <div class="faq-body"><p>Yes, it is free and there are no accounts. Your sessions, profiles and videos are stored in a local folder on your PC. You can export a JSON report if you want to share results.</p></div>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Is it ready for competition use?</summary>
+            <div class="faq-body"><p>Not yet. FTC DriveCoach is an engineering preview. Real-camera accuracy has not been measured, and the Windows installers are unsigned. Use it for practice and feedback, and treat the numbers as estimates until more validation is done.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="block">
+      <div class="wrap">
+        <div class="cta-band reveal">
+          <div>
+            <p class="kicker">Built by Team 37028</p>
+            <h2>Practice with better feedback</h2>
+            <p>DriveCoach is made by Team 37028 Hobartics. The preview is not public yet. Want to try it with your team? Email us or join our Discord, and we will share the installer when a build is ready.</p>
+            <p style="margin-top:10px">Practice Deck is our free practice planner and drill timer. It is ready to use now.</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=hobarticsftc@gmail.com&amp;su=FTC%20DriveCoach%20preview" target="_blank" rel="noopener">Email us for the preview</a>
+            <a class="btn btn-ghost" href="https://discord.gg/vA8DEcN6fA" target="_blank" rel="noopener">Join our Discord</a>
+            <button class="btn btn-ghost" type="button" data-copy="hobarticsftc@gmail.com">Copy email address</button>
+            <a class="btn btn-ghost" href="practicedeck.html">Open Practice Deck →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/hobartics-logo.webp" alt="" />
+          <div>
+            <strong>Hobartics · FTC 37028</strong>
+            <span>Hobart, WA</span>
+          </div>
+        </div>
+        <nav class="footer-links" aria-label="Footer">
+          <a href="index.html">Home</a>
+          <a href="index.html#contact">Contact</a>
+          <a href="#features">Features</a>
+          <a href="#gallery">Screenshots</a>
+          <a href="#faq">FAQ</a>
+          <a href="practicedeck.html">Practice Deck</a>
+        </nav>
+        <div class="footer-contact" aria-label="Contact Hobartics">
+          <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=hobarticsftc@gmail.com" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>hobarticsftc@gmail.com</a>
+          <a href="https://www.instagram.com/hobarticsftc/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>@hobarticsftc</a>
+          <a href="https://discord.gg/vA8DEcN6fA" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>Discord server</a>
+        </div>
+        <p class="copyright">FTC DriveCoach is made by Team 37028 Hobartics. FIRST and FIRST Tech Challenge are trademarks of FIRST.</p>
+      </div>
+      <div class="footer-word" aria-hidden="true">DriveCoach 37028</div>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" aria-label="Back to top">↑</button>
+
+  <script src="i18n.js?v=2"></script>
+  <script src="main.js?v=6"></script>
+</body>
+</html>
